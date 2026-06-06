@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RERUM — El país que nunca se industrializó</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1a1208;
+      --parchment: #f5f0e8;
+      --parchment-dark: #ede6d6;
+      --red: #8b1a1a;
+      --gold: #8a6f2e;
+      --grey: #6b6357;
+      --border: #c8b99a;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 18px;
+    }
+
+    body {
+      background-color: var(--parchment);
+      color: var(--ink);
+      font-family: 'EB Garamond', Georgia, serif;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* MASTHEAD */
+    .masthead {
+      border-bottom: 3px double var(--ink);
+      padding: 2.5rem 0 1.5rem;
+      text-align: center;
+      background-color: var(--parchment);
+      position: relative;
+    }
+
+    .masthead::before {
+      content: '✦ ✦ ✦';
+      display: block;
+      font-size: 0.7rem;
+      letter-spacing: 0.5rem;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+
+    .masthead-title {
+      font-family: 'UnifrakturMaguntia', serif;
+      font-size: 4.5rem;
+      color: var(--ink);
+      letter-spacing: 0.05em;
+      line-height: 1;
+      margin-bottom: 0.4rem;
+    }
+
+    .masthead-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: var(--grey);
+      margin-bottom: 1.2rem;
+    }
+
+    .masthead-nav {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--grey);
+    }
+
+    .masthead-nav span {
+      margin: 0 1rem;
+    }
+
+    .masthead-nav a {
+      color: var(--grey);
+      text-decoration: none;
+    }
+
+    .masthead-nav a:hover {
+      color: var(--red);
+    }
+
+    .date-line {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--grey);
+      text-align: center;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border);
+      background: var(--parchment-dark);
+    }
+
+    /* LAYOUT */
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* ARTICLE HEADER */
+    .article-header {
+      padding: 3.5rem 0 2rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2.5rem;
+    }
+
+    .article-section {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 1rem;
+    }
+
+    .article-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.8rem;
+      font-weight: 300;
+      line-height: 1.15;
+      color: var(--ink);
+      margin-bottom: 0.8rem;
+      letter-spacing: -0.01em;
+    }
+
+    .article-subtitle {
+      font-family: 'EB Garamond', serif;
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--grey);
+      margin-bottom: 1.8rem;
+      line-height: 1.5;
+    }
+
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--grey);
+    }
+
+    .article-meta .author {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .article-meta::before {
+      content: '';
+      display: block;
+      width: 2rem;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* DROP CAP */
+    .article-body p:first-of-type::first-letter {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4.2rem;
+      font-weight: 600;
+      float: left;
+      line-height: 0.75;
+      margin-right: 0.08em;
+      margin-top: 0.12em;
+      color: var(--ink);
+    }
+
+    /* ARTICLE BODY */
+    .article-body {
+      padding-bottom: 3rem;
+    }
+
+    .article-body p {
+      margin-bottom: 1.4rem;
+      text-align: justify;
+      hyphens: auto;
+      font-size: 1rem;
+    }
+
+    .article-body p + p {
+      text-indent: 1.5em;
+    }
+
+    .article-body p:first-of-type {
+      text-indent: 0;
+    }
+
+    /* SECTION BREAK */
+    .section-break {
+      text-align: center;
+      margin: 2.5rem 0;
+      color: var(--gold);
+      font-size: 0.8rem;
+      letter-spacing: 0.8rem;
+    }
+
+    /* PULL QUOTE */
+    .pull-quote {
+      border-left: 3px solid var(--red);
+      margin: 2.5rem 0 2.5rem 0;
+      padding: 0.5rem 0 0.5rem 1.8rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      font-style: italic;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    /* ORNAMENTAL DIVIDER */
+    .ornament {
+      text-align: center;
+      margin: 3rem 0;
+      color: var(--gold);
+      font-size: 1rem;
+      letter-spacing: 0.5rem;
+    }
+
+    /* CLOSING LINE */
+    .closing {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.85rem;
+      color: var(--grey);
+      font-style: italic;
+      text-align: center;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 3px double var(--ink);
+      padding: 2rem 0;
+      margin-top: 4rem;
+      text-align: center;
+      background: var(--parchment-dark);
+    }
+
+    .footer-title {
+      font-family: 'UnifrakturMaguntia', serif;
+      font-size: 2rem;
+      color: var(--ink);
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--grey);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+      html { font-size: 16px; }
+      .masthead-title { font-size: 3rem; }
+      .article-title { font-size: 2rem; }
+      .container { padding: 0 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- MASTHEAD -->
+  <header class="masthead">
+    <div class="container">
+      <div class="masthead-title">Rerum</div>
+      <div class="masthead-subtitle">Historia &middot; Economía &middot; Geopolítica</div>
+      <nav class="masthead-nav">
+        <span><a href="#">Inicio</a></span>
+        <span><a href="#">Análisis</a></span>
+        <span><a href="#">Historia Económica</a></span>
+        <span><a href="#">Acerca de</a></span>
+      </nav>
+    </div>
+  </header>
+
+  <div class="date-line">
+    Lima, junio de 2026 &nbsp;&mdash;&nbsp; Vol. I, Núm. 1
+  </div>
+
+  <!-- ARTICLE -->
+  <main class="container">
+    <article>
+
+      <header class="article-header">
+        <div class="article-section">Historia Económica del Perú</div>
+        <h1 class="article-title">El país que nunca se industrializó</h1>
+        <p class="article-subtitle">Brevísima historia económica del Perú, de Fujimori a hoy</p>
+        <div class="article-meta">
+          <span class="author">Giovanni Vidori</span>
+          <span>Historiador Económico</span>
+          <span>Junio 2026</span>
+        </div>
+      </header>
+
+      <div class="article-body">
+
+        <p>En 1990, los precios en el Perú se duplicaban cada trece días. La inflación anual había llegado al 7.649%. Entre 1987 y 1990, el PBI se contrajo casi un 30%. La deuda pública alcanzaba el 190% del producto. Las reservas internacionales estaban en cero. Un dólar, que en 1985 costaba 13 intis, costaba en 1990 185.000. El Estado no pagaba sueldos. Sendero Luminoso controlaba territorios. El país que Alberto Fujimori recibió en julio de ese año no era una economía en crisis. Era una economía que había dejado de funcionar.</p>
+
+        <p>En agosto vino el shock. En una sola noche, el precio de la gasolina subió 3.000%. Fue brutal y funcionó: la hiperinflación se detuvo en meses. Fujimori nombró como ministro de Economía a Carlos Boloña, economista de Oxford, que aplicó el programa de ajuste más rápido y completo que América Latina había visto. La inflación, que había destruido la economía durante años, se detuvo. Para 1992 el país volvía a respirar. En 1993, bajo una Asamblea Constituyente de su control —el Congreso había sido disuelto un año antes— redactó una nueva Constitución que reorganizó la arquitectura económica del Estado: banco central autónomo, privatización de empresas públicas, creación de las AFP, aranceles reducidos, controles de precios eliminados, capital libre de moverse, garantías blindadas a la inversión extranjera. Luego nombró a Jorge Camet, empresario constructor, como ministro de Economía. Entre 1993 y 2000, el PBI creció al 4,5% anual. La inversión extranjera directa pasó de cero a más de 2.000 millones de dólares anuales. El FMI aplaudió. El Banco Mundial aplaudió.</p>
+
+        <p>Lo que el mundo aplaudía tenía una sombra que nadie quiso ver. En paralelo al crecimiento, el asesor Vladimiro Montesinos operaba desde el Servicio de Inteligencia una red que compraba jueces, fiscales, congresistas, generales y propietarios de canales de televisión con dinero en efectivo. Cuando los vladivideos comenzaron a filtrarse en el año 2000, Fujimori voló a Japón y envió su renuncia por fax. El Congreso lo destituyó por incapacidad moral. Años después fue condenado a 25 años de prisión por las masacres de Barrios Altos y La Cantuta.</p>
+
+        <div class="section-break">— — —</div>
+
+        <p>Alejandro Toledo llegó en 2001. Economista de Stanford. Nombró a Pedro Pablo Kuczynski —banquero de inversión formado en Oxford y Princeton, exfuncionario del Banco Mundial y el FMI— como ministro de Economía. El modelo siguió intacto. Toledo gobernó cuando China iniciaba la industrialización más acelerada de la historia humana. La demanda china de cobre, zinc, oro y plata disparó los precios de los minerales durante casi una década. El PBI creció al 5,2% promedio anual. La pobreza cayó del 54% al 44%. Lima construyó centros comerciales y edificios de vidrio. Lo que nadie preguntó entonces, en medio de la euforia, era si ese crecimiento estaba construyendo algo nuevo o simplemente vendiendo lo que siempre había estado ahí. La respuesta estaba en las exportaciones: seguían siendo mineral sin procesar, igual que siempre. Toledo terminó su mandato acusado de haber recibido sobornos de Odebrecht —la constructora brasileña que pagaba coimas a presidentes latinoamericanos para obtener contratos de infraestructura.</p>
+
+        <p>En 2006 regresó Alan García —el mismo García de la hiperinflación. Ganó con el apoyo explícito de los grandes grupos empresariales. Nombró a Luis Carranza, economista de Rochester, como ministro de Economía. Firmó tratados de libre comercio con Estados Unidos, China, Canadá, la Unión Europea y Japón. El PBI creció al 7,2% promedio anual —el ritmo más alto desde los años cincuenta. En 2008, en plena crisis financiera global, el Perú fue uno de los pocos países de América Latina que no entró en recesión. La pobreza cayó del 44% al 27%. Los organismos internacionales bautizaron esos años como el milagro peruano. Y era el momento de hacer la pregunta que nadie hacía: ¿en qué se estaba transformando el país? En nada. El cobre seguía saliendo crudo. El oro seguía saliendo sin refinar. No había surgido un solo sector industrial que compitiera en los mercados globales. El empleo formal crecía menos que el PBI porque el crecimiento lo generaba la extracción, que emplea poco y no forma cadenas productivas. Lo que ocurría no era un milagro del modelo. Era el precio internacional del cobre subiendo, y el Perú teniendo cobre. Son dos cosas completamente distintas.</p>
+
+        <div class="pull-quote">
+          No había surgido un solo sector industrial que compitiera en los mercados globales. Lo que ocurría no era un milagro del modelo. Era el precio internacional del cobre subiendo, y el Perú teniendo cobre.
+        </div>
+
+        <p>Humala llegó en 2011 con un discurso que evocaba a Chávez y asustó a los mercados. La señal más clara de continuidad fue su nombramiento de ministro de Economía: Luis Miguel Castilla, doctor en Economía de Johns Hopkins, que Goldman Sachs describió públicamente como "el faro de la estabilidad y la ortodoxia dentro del gobierno." El modelo siguió. Los dos primeros años el PBI creció al 6% anual. Luego el precio del cobre cayó un 30% entre 2013 y 2016. El crecimiento se desaceleró al 2,4%. La pobreza, que había caído durante una década, se estancó. No había cambiado ninguna política económica, ningún ministro, ninguna ley. El mismo modelo, el mismo equipo. La inversión privada, que había crecido durante una década siguiendo el precio de los minerales, se estancó desde 2014 y no volvió a recuperar su nivel anterior. La inversión minera, que había sido el motor del boom, representaba en 2023 solo la mitad de lo que fue en 2013. Humala terminó su mandato bajo investigación por haber recibido dinero de Odebrecht.</p>
+
+        <p>Kuczynski ganó en 2016 por medio punto sobre Keiko Fujimori. Era él mismo un exministro de Economía de Toledo, banquero de Wall Street. Nombró a Alfredo Thorne —economista de Oxford y JP Morgan— como ministro de Economía. Continuidad total. En diciembre de 2017, Fujimori padre recibió un indulto presidencial tres días después de que la facción de Kenji Fujimori salvara a Kuczynski de una vacancia parlamentaria. Dos de sus ministros renunciaron en protesta. Meses después, nuevas grabaciones lo comprometieron directamente con Odebrecht. Renunció antes de una segunda vacancia.</p>
+
+        <p>Martín Vizcarra asumió. Disolvió el Congreso de mayoría fujimorista en septiembre de 2019. Un nuevo Congreso lo vacó en noviembre de 2020. Su sucesor Manuel Merino duró cinco días. Francisco Sagasti asumió la presidencia interina. Ese año la pandemia contrajo el PBI un 11%. La pobreza, que había bajado al 20,2% en 2019, subió de golpe. Y el país descubrió, con la crudeza que solo una crisis produce, que treinta años de crecimiento no habían construido una economía capaz de amortiguar un shock externo. Los países con industria, con empleo formal, con cadenas productivas diversificadas, resistieron mejor. El Perú, sin industria, sin empleo formal mayoritario, sin nada que producir cuando el mineral no se necesita, cayó más y se recuperó más lento.</p>
+
+        <p>En julio de 2021, Pedro Castillo —maestro rural de Cajamarca, sindicalista, candidato de un partido que se declara marxista-leninista— ganó la presidencia por 44.000 votos. La CONFIEP y los grandes medios lo presentaron como una amenaza existencial al modelo. En los dieciséis meses que gobernó, los ministros de Economía que nombró mantuvieron la arquitectura macroeconómica sin alteración: banco central autónomo, concesiones mineras vigentes, estabilidad fiscal preservada. El PBI creció 2,7% en 2022. En diciembre de ese año, Castillo intentó disolver el Congreso sin sustento constitucional y fue arrestado horas después.</p>
+
+        <p>Su vicepresidenta Dina Boluarte asumió con el respaldo del Congreso de mayoría fujimorista. Nombró a Alex Contreras —economista formado en el Banco Central, técnico, ortodoxo— como ministro de Economía. El mismo Congreso que había combatido a Castillo no objetó ni una sola decisión macroeconómica del nuevo gobierno. El PBI rebotó al 3,1% en 2024. En 2025, ese Congreso aprobó la Ley Chlimper 2.0: las grandes agroexportadoras pagarán el impuesto a la renta al 15% en lugar del 29,5% que paga cualquier otra empresa peruana, por diez años, con un costo fiscal de 20.000 millones de soles. El propio Ministerio de Economía la calificó de antitécnica. El Congreso la aprobó igual.</p>
+
+        <div class="section-break">— — —</div>
+
+        <p>Y debajo de toda esa historia hay un solo número que no se movió.</p>
+
+        <p>A mediados de los años noventa, los minerales representaban ya aproximadamente el 60% de las exportaciones peruanas. En 2024, representaban el 62,9%. En 2025, subieron al 67,5%. Treinta años. Diez presidentes. Doce ministros de Economía. El cobre salió crudo con Boloña y con Contreras. Con el superciclo y sin él. Con presidentes de Oxford y con presidentes de Cajamarca. La proporción no cambió. Y ese dato no es solo una estadística de comercio exterior. Es la prueba de que el Perú nunca se industrializó. Industrializarse significa transformar lo que tienes en algo de mayor valor —procesar el mineral, fabricar el producto, agregar conocimiento, generar empleo calificado, construir algo que el mundo no tenga ya. Nada de eso ocurrió. El Perú creció, sí. Pero crecer no es desarrollarse. Un país puede crecer treinta años exportando lo mismo de siempre si el precio de ese bien sube en los mercados internacionales. Lo que no puede es llamar a eso desarrollo, porque el día que el precio baja, queda exactamente donde siempre estuvo: con el mineral en el subsuelo y sin nada más que ofrecer.</p>
+
+        <div class="section-break">— — —</div>
+
+        <p>Joel Mokyr dedicó su carrera académica —reconocida con el Premio Nobel de Economía 2025, junto a Philippe Aghion y Peter Howitt— a una pregunta que la historia que acaban de leer responde con precisión que incomoda: ¿por qué algunas economías se transforman y otras no?</p>
+
+        <p>Su respuesta descarta de entrada los tres argumentos que el debate peruano repite sin parar. No es la gestión: si fuera la gestión, alguno de los doce ministros de Economía formados en las mejores universidades del mundo habría exigido transformar la estructura productiva en treinta y cuatro años. Ninguno lo hizo. Ninguno lo intentó. No es la distribución: si fuera la distribución, la habrían exigido los mismos ministros que controlaban los presupuestos. No lo hicieron porque la transformación productiva nunca estuvo en su agenda. Y no es la falta de recursos: el Perú tiene litio, cobre, oro, gas y la segunda reserva de biodiversidad del planeta.</p>
+
+        <p>La respuesta de Mokyr es más precisa y más incómoda. El desarrollo sostenido —el que genera industria, empleo formal, conocimiento aplicado, productos que compiten en los mercados globales— depende de una condición que no tiene que ver con los recursos naturales ni con la ortodoxia macroeconómica. Depende de que los grupos que ya acumularon riqueza con el sistema existente no puedan usar el aparato del Estado para garantizar que nadie los desplace. Porque cuando pueden hacerlo —cuando capturan la regulación, el financiamiento político y las leyes que deciden quién paga impuestos y quién no— no tienen ningún incentivo para transformar nada. ¿Para qué construir industria si el mineral sube solo? ¿Para qué innovar si el mercado interno está protegido? ¿Para qué competir globalmente si el Estado garantiza la rentabilidad local? La respuesta racional es no hacer nada. Y durante treinta años, no se hizo nada. El modelo eliminó al Estado como instrumento de transformación productiva. Y sin ese instrumento, ninguna economía en la historia se ha industrializado.</p>
+
+        <p>Aghion y Howitt pusieron ese mecanismo en ecuaciones. Su conclusión técnica: una economía así no colapsa. Se estabiliza en un punto donde el PBI sube cuando los precios externos suben y baja cuando bajan, pero donde la capacidad interna de la economía de aprender a producir mejor —lo que los economistas llaman Productividad Total de Factores— no mejora. Es la diferencia entre una economía que aprende y una que simplemente extrae. En el Perú, esa medida no creció entre 2015 y 2019. Entre 2020 y 2023 fue negativa. El motor interno de la economía no se detuvo. Retrocedió.</p>
+
+        <p>El contraste no necesita adornos. Corea del Sur en 1961 tenía un ingreso per cápita de 93 dólares. Hoy supera los 35.000. Lo multiplicó 317 veces en sesenta años, sin litio, sin cobre, sin gas, sin ninguno de los recursos del subsuelo peruano. Lo hizo construyendo industria —primero textil, luego siderúrgica, luego electrónica, luego semiconductores— con un Estado que eligió sectores estratégicos, condicionó su apoyo a resultados concretos en los mercados internacionales, y dejó morir a las empresas que no competían. No fue solo inversión privada. Fue inversión privada obligada a competir por un Estado que diseñó las reglas para que no hubiera otra opción. Irlanda en 1960 era uno de los países más pobres de Europa occidental. Hoy supera los 91.000 dólares per cápita. Lo hizo atrayendo industria farmacéutica y tecnológica de alto valor con condiciones precisas y con una política de Estado deliberada. Corea e Irlanda, sin el subsuelo que el Perú siempre tuvo, multiplicaron su ingreso per cápita más de diez veces más que el Perú en el mismo período.</p>
+
+        <div class="pull-quote">
+          La diferencia con Corea del Sur, Irlanda y cualquier economía que se industrializó no fue solo la inversión privada. El desarrollo requiere un Estado que obligue a transformar, no uno que se retire y espere que el mineral suba de precio.
+        </div>
+
+        <p>Porque cuando eso no ocurre, los datos lo confirman con brutalidad. El 43,7% de los niños peruanos menores de tres años tiene anemia. Puno, con el 70,7% de sus niños anémicos, es una de las principales regiones mineras del país. Cajamarca tiene el 43% de las reservas de oro del Perú —séptima posición mundial— y sus distritos mineros están entre los veinte más pobres de la República. La pobreza monetaria en 2024 era el 27,6% de la población, siete puntos por encima de 2019. La inversión en investigación y desarrollo es el 0,12% del PBI. El sistema bancario cobra el 72% anual en tarjetas de crédito y es uno de los más rentables de América Latina, no por ser más eficiente sino porque nunca tuvo competencia real que lo obligara a serlo.</p>
+
+        <p>Cuando se pregunta a los defensores del modelo por qué treinta años no transformaron la estructura productiva del país, la respuesta es invariable: mala gestión, falta de distribución, gobiernos regionales incompetentes. Pero esa respuesta la dan grupos que construyeron su rentabilidad en mercados internos protegidos, no en mercados internacionales donde la productividad es condición de supervivencia. No compiten con nadie fuera del Perú. No innovan para sobrevivir. No necesitan hacerlo. La crítica al modelo no viene de ese sector. Viene de la Academia Real Sueca de Ciencias, que en octubre de 2025 entregó su máximo reconocimiento a los economistas que demostraron formalmente por qué ese tipo de capitalismo —sin destrucción creativa, sin presión competitiva, sin política industrial— no produce desarrollo. El veredicto de Estocolmo no es ideológico. Es el tribunal académico más riguroso del mundo en economía. Y su veredicto de 2025 es el certificado formal de lo que los datos peruanos llevan mostrando desde los años noventa.</p>
+
+        <p>Lo que queda después de todo esto es el único argumento que los defensores del modelo han tenido siempre: el miedo. No un modelo alternativo. No un sector industrial que compita globalmente. No un dato que demuestre que el Perú converge hacia las economías que sí se desarrollaron. Solo el espectro de Venezuela y Bolivia como horizonte de comparación. Que el único argumento disponible para defender treinta años de modelo sea no ser lo peor del continente revela, con más elocuencia que cualquier estadística, la dimensión del fracaso. Corea del Sur no se comparó con Corea del Norte para justificar su transformación. Irlanda no se miró en los países más pobres de Europa para sentirse bien. Ambas decidieron construir algo distinto. El Perú, después de treinta años, sigue mirando hacia abajo para no ver lo que no construyó.</p>
+
+        <div class="ornament">✦</div>
+
+        <div class="closing">
+          <p><em>Giovanni Vidori es historiador económico, licenciado por la PUCP.</em></p>
+        </div>
+
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-title">Rerum</div>
+    <p class="footer-text">Historia &middot; Economía &middot; Geopolítica &nbsp;&mdash;&nbsp; Lima, Perú &nbsp;&mdash;&nbsp; 2026</p>
+  </footer>
+
+</body>
+</html>
